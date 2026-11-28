@@ -9,6 +9,7 @@ destination = Path(__file__).resolve().parents[1] / "assets" / "activity"
 namespace = {"svg": "http://www.w3.org/2000/svg"}
 prepared = {}
 
+
 for theme in ("light", "dark"):
     svg = (source / f"snake-{theme}.svg").read_text()
     root = ET.fromstring(svg)
